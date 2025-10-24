@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sidebar-background: #111827;
+  --sidebar-foreground: #F9FAFB;
+  --main-background: #F9FAFB;
+  --main-foreground: #1F2937;
+  --primary: #3B82F6;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F3F4F6;
+  --secondary-foreground: #1F2937;
+  --accent: #F472B6;
+  --accent-foreground: #FFFFFF;
+  --border: #E5E7EB;
+  --ring: #3B82F6;
+}
+
+body {
+  background-color: var(--main-background);
+  color: var(--main-foreground);
+  font-family: 'Inter', sans-serif;
+}
